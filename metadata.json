@@ -1,0 +1,6 @@
+{
+  "name": "NICAISE.A",
+  "description": "Plateforme e-commerce camerounaise de parfumerie, beauté, mode, horlogerie, bijouterie et accessoires basée à Yaoundé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
